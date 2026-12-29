@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": "f38c3f22-2f5c-40a2-865f-bada8cf73376",
+      "name": "Bharath Kumar",
+      "email": "bharathkumar@gmail.com",
+      "salt": "83bce51a7bd471285a22c93e3487eb0e",
+      "pass": "5ebd9f84eb632fc97e5cc16e8a53f9ea00f4b821de3215e5edbdd25543bc7257b376a6e3c2ff9f0a08f830dd532193e3b12100e9888c4abcd362b406ca153bdf"
+    }
+  ],
+  "tasks": [],
+  "sessions": {
+    "5b0591e3-0bce-4c8d-9a59-90c756b10787": "f38c3f22-2f5c-40a2-865f-bada8cf73376"
+  }
+}
